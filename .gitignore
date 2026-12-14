@@ -1,0 +1,4 @@
+examples/*/mesh.mat
+examples/*/input.mat
+*.asv
+octave-workspace
